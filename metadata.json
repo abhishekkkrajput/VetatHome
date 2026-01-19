@@ -1,0 +1,7 @@
+{
+  "name": "Vet At Home - India's Premium Pet Care",
+  "description": "A luxury, medical-tech, and emotion-driven veterinary service platform offering home visits, vaccinations, and emergency care with a calm, high-end aesthetic.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
